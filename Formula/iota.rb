@@ -3,11 +3,11 @@ class Iota < Formula
     homepage "https://www.iota.org"
     license "Apache-2.0"
 
-    version "1.37.0"
+    version "1.38.1-rc"
     checksums = {
-        "macos-arm64" => "a4e3e6b189c57f3f46418123d6d4cdb030795f1bd1da53eff4e1e806013a6ac9",
-        "linux-x86_64" => "8369ffc37d2079fcd2b6d41edab0d15a60aed809d4459f7bb47661a96528d103",
-        "source" => "42e0dcea761f11843608b5334e113efa82b184bca6da398727d0777303f71d25",
+        "macos-arm64" => "bf06b80f983d57772f3876d53218f67d23a9f6a134ca73b62f58e9712b114502",
+        "linux-x86_64" => "81ac396a170a685da2822bd0788e43f4880fb1ecc65a3a7619838a900ecf0d88",
+        "source" => "b5e0ca0f5054afb731d662276d9ba99aa26f8316b8a176447f5f7aa65f5351c4",
     }
     @@arch = "source"
 
